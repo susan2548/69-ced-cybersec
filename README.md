@@ -1,4 +1,12 @@
-﻿# Cyber security
+# 69-ced-cybersec
 
- ## Information
- - Supasan Anantasiri
+## Cyber Security Class Profile
+
+- ชื่อ-นามสกุล (ชื่อเล่น): ศุภสัณห์ อนันตศิริ (เมเจอร์)
+- รหัสนักศึกษา: 6702041610xxx
+- งานอดิเรก: ชอบไป long run คนเดียวในที่เงียบ ๆ
+
+  ![งานอดิเรก](hobby.png)
+
+- สิ่งที่สนใจ: Cybersecurity, AI, ภาษา
+- ความคาดหวังในวิชานี้: สามารถนำหางานในสายงานนี้ได้ , อยากเป็นราชาเเฮ็กเกอร์
